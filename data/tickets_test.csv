@@ -1,0 +1,83 @@
+ticket_id,text,true_category,true_urgency
+1140,"Support request: my payment failed but I have sufficient funds, not sure why it's being declined. Appreciate the help.",billing,medium
+1093,"Hey, my card was charged but my account still shows as unpaid, please check. Let me know.",billing,medium
+1015,The password reset email never arrived. Can you resend it or reset it manually?,account_access,high
+1137,"Hello team, my payment failed but I have sufficient funds, not sure why it's being declined. This is a bit urgent for us.",billing,medium
+1312,"Hi there, would love an option to white-label the client-facing portal. Thanks in advance.",feature_request,medium
+1014,"Hey, locked out of my account after too many failed login attempts. Need help getting back in. Appreciate the help.",account_access,high
+1286,Quick question - please consider adding a way to schedule recurring reports by email. Appreciate the help.,feature_request,low
+1330,Do you offer a discount for nonprofit organizations?,general_inquiry,low
+1315,"Hello team, would love an option to white-label the client-facing portal. Let me know.",feature_request,low
+1319,"Hi there, requesting an undo option for accidental bulk deletions. This is a bit urgent for us.",feature_request,low
+1365,Where can I find your data processing agreement for compliance review?,general_inquiry,low
+1220,"Hey, search results are returning stale data that doesn't match the current dataset.",technical_issue,high
+1116,Quick question - i want to downgrade my plan but I'm not sure how it affects my current billing cycle. Thanks.,billing,medium
+1294,"Hey, it would be great to have an audit log of who changed what and when. Thanks in advance.",feature_request,low
+1143,"Hey, i'd like to switch from monthly to annual billing, will I get a prorated credit? Appreciate the help.",billing,medium
+1403,"Hi, hope you can help. where can I download past invoices?",general_inquiry,low
+1189,"The API is returning inconsistent results for the same query, is there an outage? Let me know.",technical_issue,high
+1369,"Hi, hope you can help. where can I find your data processing agreement for compliance review? Thanks in advance.",general_inquiry,medium
+1180,"Support request: file uploads keep failing at random points, no error message shown. Let me know.",technical_issue,high
+1056,"Hi, my session keeps logging me out every few minutes, is something wrong with my account?",account_access,high
+1115,"Hi there, i want to downgrade my plan but I'm not sure how it affects my current billing cycle. Thanks.",billing,medium
+1247,The rate limit seems to be triggering far earlier than what's documented. Appreciate the help.,technical_issue,medium
+1337,Is there a limit on how many team members I can add?,general_inquiry,low
+1080,"Hey, login page just spins and never lets me in, tried three different browsers. Thanks.",account_access,high
+1109,Quick question - can you explain why my invoice this month is higher than usual?,billing,medium
+1260,Any plans to add dark mode to the dashboard?,feature_request,low
+1296,Quick question - can you add keyboard shortcuts for common actions in the editor? This is a bit urgent for us.,feature_request,low
+1054,"Hey, my session keeps logging me out every few minutes, is something wrong with my account?",account_access,high
+1181,"Hi there, file uploads keep failing at random points, no error message shown. This is a bit urgent for us.",technical_issue,high
+1160,"Hey, how do I update my billing address and VAT number on file? Thanks.",billing,medium
+1308,"Hi, hope you can help. we need multi-language support for the customer-facing widget. Appreciate the help.",feature_request,low
+1148,There's a charge on my card from you that I don't recognize.,billing,medium
+1027,"Hey, my account shows 'suspended' when I try to log in but I never got a reason why. Thanks.",account_access,high
+1217,"Hello team, webhooks aren't firing anymore even though the endpoint is confirmed working. Let me know.",technical_issue,high
+1383,"Hi, how do I add a new team member to my workspace? Thanks in advance.",general_inquiry,low
+1182,"Hi, hope you can help. file uploads keep failing at random points, no error message shown. Let me know.",technical_issue,medium
+1211,Webhooks aren't firing anymore even though the endpoint is confirmed working.,technical_issue,high
+1063,"Hi, hope you can help. i need to reset my password but the reset link in the email is expired.",account_access,low
+1344,What are your support hours and response time targets?,general_inquiry,high
+1169,The dashboard has been throwing a 500 error every time I try to load my reports.,technical_issue,high
+1366,"Hi there, where can I find your data processing agreement for compliance review? This is a bit urgent for us.",general_inquiry,low
+1288,It would be great to have an audit log of who changed what and when.,feature_request,low
+1301,"Hey, can you add keyboard shortcuts for common actions in the editor? This is a bit urgent for us.",feature_request,low
+1031,"Quick question - two-factor authentication code isn't being sent to my phone, I can't access my account.",account_access,high
+1285,"Hi, please consider adding a way to schedule recurring reports by email. Appreciate the help.",feature_request,high
+1067,"Hey, can you unlock my account, I think it got flagged for suspicious activity by mistake. Appreciate the help.",account_access,high
+1191,Support request: integration with our CRM stopped syncing two days ago with no error logs. This is a bit urgent for us.,technical_issue,high
+1050,"My session keeps logging me out every few minutes, is something wrong with my account?",account_access,high
+1222,"Hey, search results are returning stale data that doesn't match the current dataset. Let me know.",technical_issue,high
+1048,Quick question - getting 'invalid credentials' even though I'm sure I'm typing the right password. This is a bit urgent for us.,account_access,high
+1044,"Hi there, getting 'invalid credentials' even though I'm sure I'm typing the right password.",account_access,high
+1047,Getting 'invalid credentials' even though I'm sure I'm typing the right password. Thanks in advance.,account_access,high
+1035,"Hi, hope you can help. two-factor authentication code isn't being sent to my phone, I can't access my account. Thanks.",account_access,high
+1243,"Hello team, notifications stopped sending entirely as of this morning. Appreciate the help.",technical_issue,high
+1352,"Hi there, do you have an API rate limit, and where is it documented? Thanks in advance.",general_inquiry,low
+1079,"Login page just spins and never lets me in, tried three different browsers. Thanks in advance.",account_access,high
+1192,Support request: integration with our CRM stopped syncing two days ago with no error logs. Thanks.,technical_issue,high
+1131,"Hey, i need an itemized receipt for my last payment for expense reporting. Thanks.",billing,medium
+1341,Quick question - is there a limit on how many team members I can add? Thanks.,general_inquiry,high
+1386,What regions do you have data centers in?,general_inquiry,low
+1219,Quick question - search results are returning stale data that doesn't match the current dataset. Appreciate the help.,technical_issue,high
+1161,"Hey, how do I update my billing address and VAT number on file? Let me know.",billing,medium
+1049,"Hello team, getting 'invalid credentials' even though I'm sure I'm typing the right password. This is a bit urgent for us.",account_access,high
+1374,"Hello team, is there a mobile app available for iOS and Android? Let me know.",general_inquiry,low
+1213,Support request: webhooks aren't firing anymore even though the endpoint is confirmed working. Let me know.,technical_issue,high
+1205,"Hi, the mobile app crashes immediately after opening the settings page. Thanks.",technical_issue,high
+1233,"Hi, hope you can help. sSO login redirects to an error page after successful authentication with our IdP. This is a bit urgent for us.",technical_issue,high
+1174,Quick question - the dashboard has been throwing a 500 error every time I try to load my reports. This is a bit urgent for us.,technical_issue,high
+1212,"Hi there, webhooks aren't firing anymore even though the endpoint is confirmed working.",technical_issue,high
+1117,"Hi, hope you can help. i want to downgrade my plan but I'm not sure how it affects my current billing cycle. This is a bit urgent for us.",billing,low
+1232,SSO login redirects to an error page after successful authentication with our IdP.,technical_issue,high
+1406,"Hello team, where can I download past invoices? Appreciate the help.",general_inquiry,low
+1111,"Hello team, can you explain why my invoice this month is higher than usual? Appreciate the help.",billing,medium
+1370,Quick question - where can I find your data processing agreement for compliance review? Thanks in advance.,general_inquiry,low
+1283,Support request: please consider adding a way to schedule recurring reports by email. This is a bit urgent for us.,feature_request,high
+1394,Support request: do you integrate with Slack for notifications? This is a bit urgent for us.,general_inquiry,low
+1334,"Hello team, do you offer a discount for nonprofit organizations? Thanks.",general_inquiry,low
+1336,Quick question - do you offer a discount for nonprofit organizations? Let me know.,general_inquiry,low
+1059,Support request: i need to reset my password but the reset link in the email is expired. Thanks.,account_access,high
+1360,"Hi there, can I try the Business plan before committing to an annual contract?",general_inquiry,low
+1051,"My session keeps logging me out every few minutes, is something wrong with my account? This is a bit urgent for us.",account_access,high
+1221,Quick question - search results are returning stale data that doesn't match the current dataset. Let me know.,technical_issue,high

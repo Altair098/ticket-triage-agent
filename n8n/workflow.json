@@ -1,0 +1,119 @@
+{
+  "name": "Ticket Triage Agent",
+  "nodes": [
+    {
+      "name": "New Ticket Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "parameters": {
+        "path": "new-ticket",
+        "httpMethod": "POST"
+      },
+      "position": [0, 0]
+    },
+    {
+      "name": "Classify Ticket",
+      "type": "n8n-nodes-base.httpRequest",
+      "parameters": {
+        "method": "POST",
+        "url": "https://your-pipeline-service/classify",
+        "bodyParametersJson": "={{ { \"text\": $json[\"body\"][\"text\"] } }}"
+      },
+      "position": [250, 0]
+    },
+    {
+      "name": "Is Auto-Resolvable Category",
+      "type": "n8n-nodes-base.if",
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{$json[\"category\"]}}",
+              "operation": "regex",
+              "value2": "^(account_access|general_inquiry)$"
+            }
+          ]
+        }
+      },
+      "position": [500, 0]
+    },
+    {
+      "name": "Retrieve + Draft + Verify",
+      "type": "n8n-nodes-base.httpRequest",
+      "parameters": {
+        "method": "POST",
+        "url": "https://your-pipeline-service/resolve",
+        "bodyParametersJson": "={{ { \"text\": $json[\"body\"][\"text\"], \"category\": $json[\"category\"] } }}"
+      },
+      "position": [750, -100]
+    },
+    {
+      "name": "Confidence Gate",
+      "type": "n8n-nodes-base.if",
+      "parameters": {
+        "conditions": {
+          "number": [
+            {
+              "value1": "={{$json[\"confidence\"]}}",
+              "operation": "largerEqual",
+              "value2": 0.7
+            }
+          ]
+        }
+      },
+      "position": [1000, -100]
+    },
+    {
+      "name": "Auto-Resolve: Reply via Zendesk",
+      "type": "n8n-nodes-base.httpRequest",
+      "parameters": {
+        "method": "PUT",
+        "url": "={{ \"https://your-subdomain.zendesk.com/api/v2/tickets/\" + $json[\"ticket_id\"] + \".json\" }}",
+        "bodyParametersJson": "={{ { \"ticket\": { \"comment\": { \"body\": $json[\"draft_response\"], \"public\": true }, \"status\": \"solved\" } } }}"
+      },
+      "position": [1250, -150]
+    },
+    {
+      "name": "Escalate: Attach Context and Route to Human",
+      "type": "n8n-nodes-base.httpRequest",
+      "parameters": {
+        "method": "PUT",
+        "url": "={{ \"https://your-subdomain.zendesk.com/api/v2/tickets/\" + $json[\"ticket_id\"] + \".json\" }}",
+        "bodyParametersJson": "={{ { \"ticket\": { \"comment\": { \"body\": \"[Internal] Suggested category: \" + $json[\"category\"] + \". Draft (unverified): \" + $json[\"draft_response\"], \"public\": false }, \"priority\": $json[\"urgency\"] } } }}"
+      },
+      "position": [1250, 50]
+    },
+    {
+      "name": "Escalate Directly: Attach Category Only",
+      "type": "n8n-nodes-base.httpRequest",
+      "parameters": {
+        "method": "PUT",
+        "url": "={{ \"https://your-subdomain.zendesk.com/api/v2/tickets/\" + $json[\"ticket_id\"] + \".json\" }}",
+        "bodyParametersJson": "={{ { \"ticket\": { \"comment\": { \"body\": \"[Internal] Suggested category: \" + $json[\"category\"], \"public\": false }, \"priority\": $json[\"urgency\"] } } }}"
+      },
+      "position": [750, 150]
+    }
+  ],
+  "connections": {
+    "New Ticket Webhook": {
+      "main": [[{ "node": "Classify Ticket", "type": "main", "index": 0 }]]
+    },
+    "Classify Ticket": {
+      "main": [[{ "node": "Is Auto-Resolvable Category", "type": "main", "index": 0 }]]
+    },
+    "Is Auto-Resolvable Category": {
+      "main": [
+        [{ "node": "Retrieve + Draft + Verify", "type": "main", "index": 0 }],
+        [{ "node": "Escalate Directly: Attach Category Only", "type": "main", "index": 0 }]
+      ]
+    },
+    "Retrieve + Draft + Verify": {
+      "main": [[{ "node": "Confidence Gate", "type": "main", "index": 0 }]]
+    },
+    "Confidence Gate": {
+      "main": [
+        [{ "node": "Auto-Resolve: Reply via Zendesk", "type": "main", "index": 0 }],
+        [{ "node": "Escalate: Attach Context and Route to Human", "type": "main", "index": 0 }]
+      ]
+    }
+  }
+}

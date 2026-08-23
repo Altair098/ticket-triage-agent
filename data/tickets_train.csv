@@ -1,0 +1,325 @@
+ticket_id,text,true_category,true_urgency
+1002,"Hi, i can't log into my account, it keeps saying my password is wrong even after I reset it.",account_access,high
+1225,The bulk import tool times out on files larger than 5MB.,technical_issue,high
+1368,"Hi, where can I find your data processing agreement for compliance review? Thanks in advance.",general_inquiry,high
+1332,Support request: do you offer a discount for nonprofit organizations? This is a bit urgent for us.,general_inquiry,low
+1065,"Can you unlock my account, I think it got flagged for suspicious activity by mistake. Appreciate the help.",account_access,medium
+1234,"Hi there, sSO login redirects to an error page after successful authentication with our IdP. Let me know.",technical_issue,high
+1001,"I can't log into my account, it keeps saying my password is wrong even after I reset it.",account_access,low
+1331,"Hello team, do you offer a discount for nonprofit organizations?",general_inquiry,medium
+1196,"Hey, integration with our CRM stopped syncing two days ago with no error logs. Let me know.",technical_issue,low
+1076,"Hey, i forgot the email I signed up with and can't find a way to recover my account. This is a bit urgent for us.",account_access,high
+1265,"Hey, any plans to add dark mode to the dashboard? Thanks in advance.",feature_request,low
+1282,"Hi, hope you can help. please consider adding a way to schedule recurring reports by email. Appreciate the help.",feature_request,low
+1069,"Hello team, can you unlock my account, I think it got flagged for suspicious activity by mistake. Thanks in advance.",account_access,high
+1379,How do I add a new team member to my workspace?,general_inquiry,low
+1133,Quick question - i need an itemized receipt for my last payment for expense reporting. Thanks.,billing,medium
+1128,"Hello team, i need an itemized receipt for my last payment for expense reporting. Thanks in advance.",billing,medium
+1204,The mobile app crashes immediately after opening the settings page.,technical_issue,high
+1094,"Hi, my card was charged but my account still shows as unpaid, please check. This is a bit urgent for us.",billing,medium
+1139,"Hi, my payment failed but I have sufficient funds, not sure why it's being declined. This is a bit urgent for us.",billing,medium
+1032,"Hey, two-factor authentication code isn't being sent to my phone, I can't access my account. This is a bit urgent for us.",account_access,high
+1184,"Quick question - the API is returning inconsistent results for the same query, is there an outage? Let me know.",technical_issue,high
+1125,"Hello team, the discount code I used at signup wasn't applied to my invoice. Thanks.",billing,medium
+1178,"Hello team, file uploads keep failing at random points, no error message shown. Thanks in advance.",technical_issue,high
+1351,"Do you have an API rate limit, and where is it documented?",general_inquiry,low
+1316,Requesting an undo option for accidental bulk deletions.,feature_request,low
+1303,Quick question - we need multi-language support for the customer-facing widget.,feature_request,low
+1008,Locked out of my account after too many failed login attempts. Need help getting back in.,account_access,medium
+1266,"Hello team, any plans to add dark mode to the dashboard? Appreciate the help.",feature_request,low
+1297,Quick question - can you add keyboard shortcuts for common actions in the editor? Let me know.,feature_request,low
+1052,"Hi there, my session keeps logging me out every few minutes, is something wrong with my account? Let me know.",account_access,high
+1363,"Hi, can I try the Business plan before committing to an annual contract? Let me know.",general_inquiry,low
+1058,Quick question - i need to reset my password but the reset link in the email is expired. This is a bit urgent for us.,account_access,low
+1381,Quick question - how do I add a new team member to my workspace? Thanks.,general_inquiry,low
+1276,We'd like the ability to set custom roles beyond admin and viewer. Thanks.,feature_request,low
+1123,"Hi, the discount code I used at signup wasn't applied to my invoice. Appreciate the help.",billing,medium
+1134,"My payment failed but I have sufficient funds, not sure why it's being declined.",billing,medium
+1385,"Hi there, how do I add a new team member to my workspace? Thanks.",general_inquiry,low
+1275,Quick question - we'd like the ability to set custom roles beyond admin and viewer. This is a bit urgent for us.,feature_request,low
+1041,"Hi, i changed my email address and now I can't log in with either the old or new one. Let me know.",account_access,high
+1150,Quick question - there's a charge on my card from you that I don't recognize. Let me know.,billing,medium
+1108,"Hi, can you explain why my invoice this month is higher than usual? Thanks.",billing,medium
+1060,"Hey, i need to reset my password but the reset link in the email is expired. Thanks in advance.",account_access,high
+1025,"Hi, my account shows 'suspended' when I try to log in but I never got a reason why. This is a bit urgent for us.",account_access,high
+1328,Quick question - what's the difference between the Pro and Business plans?,general_inquiry,low
+1194,Integration with our CRM stopped syncing two days ago with no error logs. Appreciate the help.,technical_issue,high
+1240,Quick question - notifications stopped sending entirely as of this morning. Thanks in advance.,technical_issue,high
+1132,"Hi, hope you can help. i need an itemized receipt for my last payment for expense reporting. Appreciate the help.",billing,medium
+1082,"Hi, hope you can help. login page just spins and never lets me in, tried three different browsers. Thanks.",account_access,high
+1070,"Hi, hope you can help. can you unlock my account, I think it got flagged for suspicious activity by mistake. Let me know.",account_access,high
+1034,"Hi, hope you can help. two-factor authentication code isn't being sent to my phone, I can't access my account. Let me know.",account_access,high
+1176,"File uploads keep failing at random points, no error message shown.",technical_issue,medium
+1377,Is there a mobile app available for iOS and Android? Thanks in advance.,general_inquiry,low
+1302,We need multi-language support for the customer-facing widget.,feature_request,low
+1098,"Hi there, my card was charged but my account still shows as unpaid, please check. Appreciate the help.",billing,medium
+1378,"Hi there, is there a mobile app available for iOS and Android? Thanks.",general_inquiry,low
+1210,Quick question - the mobile app crashes immediately after opening the settings page. Thanks in advance.,technical_issue,high
+1333,"Hey, do you offer a discount for nonprofit organizations? Let me know.",general_inquiry,low
+1089,"I was charged twice for my subscription this month, can you refund the duplicate? Thanks in advance.",billing,low
+1281,Please consider adding a way to schedule recurring reports by email.,feature_request,low
+1153,Support request: there's a charge on my card from you that I don't recognize. This is a bit urgent for us.,billing,medium
+1273,Could you add support for exporting reports directly to Google Sheets? Let me know.,feature_request,low
+1171,"Hi, hope you can help. the dashboard has been throwing a 500 error every time I try to load my reports. Thanks.",technical_issue,high
+1293,It would be great to have an audit log of who changed what and when. Thanks in advance.,feature_request,low
+1246,The rate limit seems to be triggering far earlier than what's documented.,technical_issue,high
+1186,"Hey, the API is returning inconsistent results for the same query, is there an outage? Let me know.",technical_issue,high
+1373,Support request: is there a mobile app available for iOS and Android? This is a bit urgent for us.,general_inquiry,low
+1244,Notifications stopped sending entirely as of this morning. Thanks in advance.,technical_issue,high
+1156,Quick question - how do I update my billing address and VAT number on file? This is a bit urgent for us.,billing,medium
+1239,Notifications stopped sending entirely as of this morning.,technical_issue,high
+1003,"Quick question - i can't log into my account, it keeps saying my password is wrong even after I reset it. Thanks.",account_access,high
+1120,The discount code I used at signup wasn't applied to my invoice.,billing,medium
+1228,"Hey, the bulk import tool times out on files larger than 5MB.",technical_issue,high
+1055,"Hey, my session keeps logging me out every few minutes, is something wrong with my account? This is a bit urgent for us.",account_access,high
+1012,Support request: locked out of my account after too many failed login attempts. Need help getting back in. Appreciate the help.,account_access,high
+1124,Support request: the discount code I used at signup wasn't applied to my invoice. This is a bit urgent for us.,billing,medium
+1238,"Hey, sSO login redirects to an error page after successful authentication with our IdP.",technical_issue,high
+1097,"Hi, my card was charged but my account still shows as unpaid, please check. Let me know.",billing,medium
+1141,"I'd like to switch from monthly to annual billing, will I get a prorated credit?",billing,medium
+1271,"Hi, hope you can help. could you add support for exporting reports directly to Google Sheets? Let me know.",feature_request,low
+1101,"Hi, hope you can help. i cancelled my plan last week but got billed again today. This is a bit urgent for us.",billing,medium
+1092,"My card was charged but my account still shows as unpaid, please check.",billing,medium
+1335,"Hi, hope you can help. do you offer a discount for nonprofit organizations? Thanks in advance.",general_inquiry,low
+1017,Quick question - the password reset email never arrived. Can you resend it or reset it manually? Thanks in advance.,account_access,high
+1253,It would help a lot if we could bulk-edit tags instead of one at a time.,feature_request,low
+1198,Export to CSV produces a corrupted file that won't open in Excel. Appreciate the help.,technical_issue,low
+1355,"Hi there, do you have an API rate limit, and where is it documented? This is a bit urgent for us.",general_inquiry,low
+1197,Export to CSV produces a corrupted file that won't open in Excel.,technical_issue,high
+1202,Export to CSV produces a corrupted file that won't open in Excel. This is a bit urgent for us.,technical_issue,high
+1157,"Hi there, how do I update my billing address and VAT number on file?",billing,medium
+1096,"My card was charged but my account still shows as unpaid, please check. This is a bit urgent for us.",billing,medium
+1237,Quick question - sSO login redirects to an error page after successful authentication with our IdP. Appreciate the help.,technical_issue,high
+1138,"Quick question - my payment failed but I have sufficient funds, not sure why it's being declined.",billing,medium
+1235,"Hi there, sSO login redirects to an error page after successful authentication with our IdP. Appreciate the help.",technical_issue,high
+1179,"Hey, file uploads keep failing at random points, no error message shown.",technical_issue,high
+1323,What's the difference between the Pro and Business plans?,general_inquiry,low
+1085,"I was charged twice for my subscription this month, can you refund the duplicate?",billing,medium
+1226,Quick question - the bulk import tool times out on files larger than 5MB. This is a bit urgent for us.,technical_issue,high
+1033,"Hi there, two-factor authentication code isn't being sent to my phone, I can't access my account. Thanks.",account_access,high
+1400,Where can I download past invoices?,general_inquiry,low
+1223,Support request: search results are returning stale data that doesn't match the current dataset. Appreciate the help.,technical_issue,high
+1402,"Hi, where can I download past invoices? Let me know.",general_inquiry,low
+1072,"Hi, i forgot the email I signed up with and can't find a way to recover my account.",account_access,high
+1013,Quick question - locked out of my account after too many failed login attempts. Need help getting back in. Thanks.,account_access,high
+1106,Can you explain why my invoice this month is higher than usual?,billing,medium
+1009,"Hi, hope you can help. locked out of my account after too many failed login attempts. Need help getting back in. This is a bit urgent for us.",account_access,medium
+1043,Getting 'invalid credentials' even though I'm sure I'm typing the right password.,account_access,high
+1289,"Hi, hope you can help. it would be great to have an audit log of who changed what and when.",feature_request,low
+1170,Support request: the dashboard has been throwing a 500 error every time I try to load my reports. This is a bit urgent for us.,technical_issue,high
+1309,Would love an option to white-label the client-facing portal.,feature_request,low
+1007,"Support request: i can't log into my account, it keeps saying my password is wrong even after I reset it.",account_access,high
+1077,"Hi, hope you can help. i forgot the email I signed up with and can't find a way to recover my account. Thanks.",account_access,high
+1393,Do you integrate with Slack for notifications?,general_inquiry,low
+1208,Support request: the mobile app crashes immediately after opening the settings page. Let me know.,technical_issue,high
+1100,"Hi, i cancelled my plan last week but got billed again today.",billing,medium
+1053,"Hi there, my session keeps logging me out every few minutes, is something wrong with my account? Appreciate the help.",account_access,high
+1201,"Hey, export to CSV produces a corrupted file that won't open in Excel. Thanks.",technical_issue,high
+1256,It would help a lot if we could bulk-edit tags instead of one at a time. This is a bit urgent for us.,feature_request,low
+1229,"Hey, the bulk import tool times out on files larger than 5MB. Thanks in advance.",technical_issue,high
+1388,"Hello team, what regions do you have data centers in? This is a bit urgent for us.",general_inquiry,low
+1313,"Hi, hope you can help. would love an option to white-label the client-facing portal. Thanks in advance.",feature_request,medium
+1216,"Hi, hope you can help. webhooks aren't firing anymore even though the endpoint is confirmed working. Thanks in advance.",technical_issue,high
+1380,How do I add a new team member to my workspace? Let me know.,general_inquiry,low
+1261,"Hi, hope you can help. any plans to add dark mode to the dashboard?",feature_request,low
+1068,"Hi, hope you can help. can you unlock my account, I think it got flagged for suspicious activity by mistake. Thanks.",account_access,high
+1126,Support request: the discount code I used at signup wasn't applied to my invoice.,billing,medium
+1361,Support request: can I try the Business plan before committing to an annual contract?,general_inquiry,low
+1230,Support request: the bulk import tool times out on files larger than 5MB. Let me know.,technical_issue,high
+1064,"Can you unlock my account, I think it got flagged for suspicious activity by mistake.",account_access,high
+1339,Support request: is there a limit on how many team members I can add? Thanks in advance.,general_inquiry,low
+1359,Support request: can I try the Business plan before committing to an annual contract? This is a bit urgent for us.,general_inquiry,low
+1242,"Hey, notifications stopped sending entirely as of this morning. Appreciate the help.",technical_issue,high
+1022,My account shows 'suspended' when I try to log in but I never got a reason why.,account_access,high
+1088,"Hey, i was charged twice for my subscription this month, can you refund the duplicate?",billing,high
+1310,Support request: would love an option to white-label the client-facing portal. Thanks.,feature_request,high
+1144,"Hi there, i'd like to switch from monthly to annual billing, will I get a prorated credit? This is a bit urgent for us.",billing,medium
+1314,Support request: would love an option to white-label the client-facing portal. Let me know.,feature_request,low
+1364,"Hi there, can I try the Business plan before committing to an annual contract? Thanks in advance.",general_inquiry,low
+1129,"Hi, i need an itemized receipt for my last payment for expense reporting. Let me know.",billing,medium
+1122,"Hey, the discount code I used at signup wasn't applied to my invoice. Thanks in advance.",billing,medium
+1172,"Hi, hope you can help. the dashboard has been throwing a 500 error every time I try to load my reports. Let me know.",technical_issue,high
+1387,"Hey, what regions do you have data centers in? Appreciate the help.",general_inquiry,medium
+1154,"Hi there, there's a charge on my card from you that I don't recognize. Let me know.",billing,medium
+1252,Quick question - the rate limit seems to be triggering far earlier than what's documented.,technical_issue,high
+1142,"Support request: i'd like to switch from monthly to annual billing, will I get a prorated credit?",billing,medium
+1188,"Support request: the API is returning inconsistent results for the same query, is there an outage? Let me know.",technical_issue,high
+1099,I cancelled my plan last week but got billed again today.,billing,medium
+1279,"Hello team, we'd like the ability to set custom roles beyond admin and viewer. This is a bit urgent for us.",feature_request,low
+1278,"Hi, hope you can help. we'd like the ability to set custom roles beyond admin and viewer. Appreciate the help.",feature_request,low
+1185,"Support request: the API is returning inconsistent results for the same query, is there an outage? This is a bit urgent for us.",technical_issue,high
+1401,Support request: where can I download past invoices? Thanks in advance.,general_inquiry,low
+1095,"Hey, my card was charged but my account still shows as unpaid, please check. This is a bit urgent for us.",billing,medium
+1173,Quick question - the dashboard has been throwing a 500 error every time I try to load my reports. Thanks.,technical_issue,high
+1010,Quick question - locked out of my account after too many failed login attempts. Need help getting back in.,account_access,high
+1347,"Hey, what are your support hours and response time targets? This is a bit urgent for us.",general_inquiry,low
+1353,"Support request: do you have an API rate limit, and where is it documented? Thanks.",general_inquiry,low
+1214,"Hi, webhooks aren't firing anymore even though the endpoint is confirmed working. Let me know.",technical_issue,high
+1019,"Hey, the password reset email never arrived. Can you resend it or reset it manually? Thanks in advance.",account_access,high
+1130,I need an itemized receipt for my last payment for expense reporting. Let me know.,billing,medium
+1091,"I was charged twice for my subscription this month, can you refund the duplicate? This is a bit urgent for us.",billing,medium
+1327,"Hello team, what's the difference between the Pro and Business plans? Thanks in advance.",general_inquiry,low
+1152,Quick question - there's a charge on my card from you that I don't recognize. Thanks.,billing,medium
+1280,Support request: we'd like the ability to set custom roles beyond admin and viewer. Thanks in advance.,feature_request,low
+1078,"Login page just spins and never lets me in, tried three different browsers.",account_access,medium
+1162,"I was charged in the wrong currency, can this be corrected?",billing,medium
+1114,Support request: i want to downgrade my plan but I'm not sure how it affects my current billing cycle. Appreciate the help.,billing,medium
+1121,The discount code I used at signup wasn't applied to my invoice. Appreciate the help.,billing,medium
+1018,"Hi there, the password reset email never arrived. Can you resend it or reset it manually? This is a bit urgent for us.",account_access,high
+1277,"Hi, hope you can help. we'd like the ability to set custom roles beyond admin and viewer. This is a bit urgent for us.",feature_request,low
+1039,"Hello team, i changed my email address and now I can't log in with either the old or new one. Thanks in advance.",account_access,high
+1245,"Hello team, notifications stopped sending entirely as of this morning. Thanks in advance.",technical_issue,high
+1183,"The API is returning inconsistent results for the same query, is there an outage?",technical_issue,high
+1083,"Support request: login page just spins and never lets me in, tried three different browsers.",account_access,high
+1304,Quick question - we need multi-language support for the customer-facing widget. Thanks in advance.,feature_request,low
+1390,"Hello team, what regions do you have data centers in? Thanks.",general_inquiry,low
+1165,"Hi, hope you can help. i was charged in the wrong currency, can this be corrected?",billing,medium
+1322,Support request: requesting an undo option for accidental bulk deletions. Appreciate the help.,feature_request,low
+1307,"Hi, hope you can help. we need multi-language support for the customer-facing widget. This is a bit urgent for us.",feature_request,low
+1345,What are your support hours and response time targets? This is a bit urgent for us.,general_inquiry,low
+1268,"Hi, hope you can help. could you add support for exporting reports directly to Google Sheets? Thanks in advance.",feature_request,low
+1145,"Hi there, i'd like to switch from monthly to annual billing, will I get a prorated credit? Thanks in advance.",billing,medium
+1119,"Hi, i want to downgrade my plan but I'm not sure how it affects my current billing cycle. Thanks in advance.",billing,medium
+1127,I need an itemized receipt for my last payment for expense reporting.,billing,medium
+1384,"Hey, how do I add a new team member to my workspace? Thanks in advance.",general_inquiry,low
+1046,"Hello team, getting 'invalid credentials' even though I'm sure I'm typing the right password. Let me know.",account_access,high
+1207,The mobile app crashes immediately after opening the settings page. Appreciate the help.,technical_issue,high
+1267,Could you add support for exporting reports directly to Google Sheets?,feature_request,low
+1040,Support request: i changed my email address and now I can't log in with either the old or new one. This is a bit urgent for us.,account_access,high
+1329,What's the difference between the Pro and Business plans? Appreciate the help.,general_inquiry,low
+1045,Quick question - getting 'invalid credentials' even though I'm sure I'm typing the right password. Let me know.,account_access,high
+1405,"Hello team, where can I download past invoices?",general_inquiry,low
+1066,"Hi, can you unlock my account, I think it got flagged for suspicious activity by mistake. This is a bit urgent for us.",account_access,high
+1350,"Hello team, what are your support hours and response time targets? Thanks in advance.",general_inquiry,medium
+1300,"Hello team, can you add keyboard shortcuts for common actions in the editor? Let me know.",feature_request,low
+1061,Quick question - i need to reset my password but the reset link in the email is expired. Let me know.,account_access,high
+1038,"Hi, hope you can help. i changed my email address and now I can't log in with either the old or new one.",account_access,high
+1166,"Hey, i was charged in the wrong currency, can this be corrected?",billing,medium
+1187,"Hey, the API is returning inconsistent results for the same query, is there an outage? Appreciate the help.",technical_issue,high
+1209,"Hey, the mobile app crashes immediately after opening the settings page.",technical_issue,high
+1262,"Hey, any plans to add dark mode to the dashboard? Appreciate the help.",feature_request,low
+1199,"Hey, export to CSV produces a corrupted file that won't open in Excel. Thanks in advance.",technical_issue,high
+1372,Is there a mobile app available for iOS and Android?,general_inquiry,low
+1231,"Hi, hope you can help. the bulk import tool times out on files larger than 5MB. Thanks in advance.",technical_issue,high
+1136,"Hi, my payment failed but I have sufficient funds, not sure why it's being declined. Appreciate the help.",billing,medium
+1248,"Hi, hope you can help. the rate limit seems to be triggering far earlier than what's documented.",technical_issue,high
+1163,"Support request: i was charged in the wrong currency, can this be corrected? Thanks.",billing,medium
+1269,Quick question - could you add support for exporting reports directly to Google Sheets? Thanks in advance.,feature_request,low
+1346,"Hi, hope you can help. what are your support hours and response time targets? Appreciate the help.",general_inquiry,low
+1395,"Hi, do you integrate with Slack for notifications? Thanks in advance.",general_inquiry,low
+1200,"Hi, export to CSV produces a corrupted file that won't open in Excel. Thanks in advance.",technical_issue,high
+1086,"Hi, hope you can help. i was charged twice for my subscription this month, can you refund the duplicate? Thanks.",billing,medium
+1399,Do you integrate with Slack for notifications? Thanks in advance.,general_inquiry,low
+1087,"Hey, i was charged twice for my subscription this month, can you refund the duplicate? Appreciate the help.",billing,medium
+1371,Support request: where can I find your data processing agreement for compliance review?,general_inquiry,low
+1299,"Hey, can you add keyboard shortcuts for common actions in the editor? Let me know.",feature_request,low
+1264,"Hi, any plans to add dark mode to the dashboard? This is a bit urgent for us.",feature_request,low
+1021,"Hey, the password reset email never arrived. Can you resend it or reset it manually? Appreciate the help.",account_access,high
+1135,"Hi there, my payment failed but I have sufficient funds, not sure why it's being declined.",billing,medium
+1103,Quick question - i cancelled my plan last week but got billed again today. Thanks.,billing,medium
+1151,There's a charge on my card from you that I don't recognize. Appreciate the help.,billing,medium
+1224,Search results are returning stale data that doesn't match the current dataset. Let me know.,technical_issue,high
+1362,Quick question - can I try the Business plan before committing to an annual contract? This is a bit urgent for us.,general_inquiry,low
+1028,"Hi, hope you can help. my account shows 'suspended' when I try to log in but I never got a reason why. Let me know.",account_access,low
+1358,Can I try the Business plan before committing to an annual contract?,general_inquiry,low
+1251,"Hello team, the rate limit seems to be triggering far earlier than what's documented. This is a bit urgent for us.",technical_issue,high
+1023,"Hi there, my account shows 'suspended' when I try to log in but I never got a reason why. Thanks.",account_access,high
+1320,Support request: requesting an undo option for accidental bulk deletions. Thanks in advance.,feature_request,low
+1342,Support request: is there a limit on how many team members I can add? Let me know.,general_inquiry,low
+1318,"Hi, hope you can help. requesting an undo option for accidental bulk deletions. Appreciate the help.",feature_request,low
+1292,"Hi, hope you can help. it would be great to have an audit log of who changed what and when. Thanks in advance.",feature_request,low
+1324,Quick question - what's the difference between the Pro and Business plans? Thanks.,general_inquiry,low
+1317,"Hello team, requesting an undo option for accidental bulk deletions.",feature_request,low
+1367,"Hey, where can I find your data processing agreement for compliance review? Thanks in advance.",general_inquiry,low
+1084,"Hello team, login page just spins and never lets me in, tried three different browsers. Let me know.",account_access,high
+1006,"Hi, i can't log into my account, it keeps saying my password is wrong even after I reset it. This is a bit urgent for us.",account_access,high
+1241,Quick question - notifications stopped sending entirely as of this morning.,technical_issue,high
+1030,"Hi there, two-factor authentication code isn't being sent to my phone, I can't access my account. Let me know.",account_access,high
+1075,"Hey, i forgot the email I signed up with and can't find a way to recover my account. Thanks.",account_access,high
+1107,Quick question - can you explain why my invoice this month is higher than usual? Thanks in advance.,billing,medium
+1164,"Hello team, i was charged in the wrong currency, can this be corrected? Thanks in advance.",billing,medium
+1258,"Hey, it would help a lot if we could bulk-edit tags instead of one at a time. Appreciate the help.",feature_request,medium
+1104,"Hi there, i cancelled my plan last week but got billed again today.",billing,medium
+1147,"Quick question - i'd like to switch from monthly to annual billing, will I get a prorated credit? This is a bit urgent for us.",billing,medium
+1110,"Hi, can you explain why my invoice this month is higher than usual? Thanks in advance.",billing,medium
+1356,"Quick question - do you have an API rate limit, and where is it documented? Thanks.",general_inquiry,low
+1298,"Hi, hope you can help. can you add keyboard shortcuts for common actions in the editor? Let me know.",feature_request,low
+1254,"Hi, hope you can help. it would help a lot if we could bulk-edit tags instead of one at a time. Appreciate the help.",feature_request,low
+1020,"Hi, the password reset email never arrived. Can you resend it or reset it manually?",account_access,high
+1236,"Hi, hope you can help. sSO login redirects to an error page after successful authentication with our IdP. Appreciate the help.",technical_issue,high
+1259,"Hey, it would help a lot if we could bulk-edit tags instead of one at a time. Thanks.",feature_request,low
+1005,"Hi, i can't log into my account, it keeps saying my password is wrong even after I reset it. Thanks in advance.",account_access,high
+1112,Quick question - can you explain why my invoice this month is higher than usual? This is a bit urgent for us.,billing,medium
+1011,"Hello team, locked out of my account after too many failed login attempts. Need help getting back in. Thanks in advance.",account_access,high
+1305,Quick question - we need multi-language support for the customer-facing widget. This is a bit urgent for us.,feature_request,low
+1287,"Hi, please consider adding a way to schedule recurring reports by email. Let me know.",feature_request,low
+1102,"Hey, i cancelled my plan last week but got billed again today. This is a bit urgent for us.",billing,medium
+1037,"Hey, i changed my email address and now I can't log in with either the old or new one. Thanks.",account_access,high
+1404,"Hi, where can I download past invoices? Appreciate the help.",general_inquiry,low
+1257,"Hi, it would help a lot if we could bulk-edit tags instead of one at a time. Thanks.",feature_request,low
+1118,Support request: i want to downgrade my plan but I'm not sure how it affects my current billing cycle. This is a bit urgent for us.,billing,medium
+1195,Support request: integration with our CRM stopped syncing two days ago with no error logs. Appreciate the help.,technical_issue,high
+1398,"Hey, do you integrate with Slack for notifications? This is a bit urgent for us.",general_inquiry,medium
+1090,"Hi there, i was charged twice for my subscription this month, can you refund the duplicate?",billing,low
+1284,Please consider adding a way to schedule recurring reports by email. Let me know.,feature_request,low
+1255,Support request: it would help a lot if we could bulk-edit tags instead of one at a time. Appreciate the help.,feature_request,low
+1274,We'd like the ability to set custom roles beyond admin and viewer.,feature_request,low
+1062,"Hi there, i need to reset my password but the reset link in the email is expired. Let me know.",account_access,high
+1168,"Hi, hope you can help. i was charged in the wrong currency, can this be corrected? Thanks in advance.",billing,medium
+1149,"Hello team, there's a charge on my card from you that I don't recognize. This is a bit urgent for us.",billing,medium
+1382,"Hi, how do I add a new team member to my workspace? Let me know.",general_inquiry,low
+1071,I forgot the email I signed up with and can't find a way to recover my account.,account_access,high
+1349,Quick question - what are your support hours and response time targets? Thanks in advance.,general_inquiry,low
+1155,How do I update my billing address and VAT number on file?,billing,medium
+1105,"Hey, i cancelled my plan last week but got billed again today. Appreciate the help.",billing,medium
+1321,"Hi, requesting an undo option for accidental bulk deletions. Appreciate the help.",feature_request,low
+1029,"Two-factor authentication code isn't being sent to my phone, I can't access my account.",account_access,high
+1203,"Hello team, export to CSV produces a corrupted file that won't open in Excel. Thanks.",technical_issue,high
+1113,I want to downgrade my plan but I'm not sure how it affects my current billing cycle.,billing,medium
+1024,Quick question - my account shows 'suspended' when I try to log in but I never got a reason why. Thanks in advance.,account_access,high
+1158,"Hey, how do I update my billing address and VAT number on file? Thanks in advance.",billing,medium
+1270,Support request: could you add support for exporting reports directly to Google Sheets? Appreciate the help.,feature_request,low
+1250,The rate limit seems to be triggering far earlier than what's documented. Thanks.,technical_issue,high
+1146,"Hi, i'd like to switch from monthly to annual billing, will I get a prorated credit? Thanks in advance.",billing,medium
+1057,I need to reset my password but the reset link in the email is expired.,account_access,high
+1396,"Hi, do you integrate with Slack for notifications? Let me know.",general_inquiry,low
+1177,"Hey, file uploads keep failing at random points, no error message shown. Let me know.",technical_issue,high
+1340,Quick question - is there a limit on how many team members I can add? Let me know.,general_inquiry,low
+1263,"Hey, any plans to add dark mode to the dashboard? Let me know.",feature_request,low
+1311,Support request: would love an option to white-label the client-facing portal.,feature_request,low
+1295,Can you add keyboard shortcuts for common actions in the editor?,feature_request,low
+1389,What regions do you have data centers in? Appreciate the help.,general_inquiry,low
+1338,Quick question - is there a limit on how many team members I can add? Thanks in advance.,general_inquiry,low
+1249,"Hi, the rate limit seems to be triggering far earlier than what's documented. Let me know.",technical_issue,high
+1218,Search results are returning stale data that doesn't match the current dataset.,technical_issue,high
+1227,The bulk import tool times out on files larger than 5MB. This is a bit urgent for us.,technical_issue,medium
+1325,"Hi, what's the difference between the Pro and Business plans? Let me know.",general_inquiry,low
+1042,"Hi, hope you can help. i changed my email address and now I can't log in with either the old or new one. This is a bit urgent for us.",account_access,high
+1026,"Hello team, my account shows 'suspended' when I try to log in but I never got a reason why. This is a bit urgent for us.",account_access,high
+1306,"Hi, hope you can help. we need multi-language support for the customer-facing widget. Thanks.",feature_request,low
+1348,"Hi there, what are your support hours and response time targets? Thanks.",general_inquiry,low
+1357,"Quick question - do you have an API rate limit, and where is it documented? Let me know.",general_inquiry,low
+1375,"Hi, is there a mobile app available for iOS and Android? Let me know.",general_inquiry,high
+1291,"Hello team, it would be great to have an audit log of who changed what and when. Appreciate the help.",feature_request,low
+1167,"Hi, hope you can help. i was charged in the wrong currency, can this be corrected? Thanks.",billing,medium
+1354,"Hey, do you have an API rate limit, and where is it documented? Thanks.",general_inquiry,low
+1190,Integration with our CRM stopped syncing two days ago with no error logs.,technical_issue,high
+1081,"Support request: login page just spins and never lets me in, tried three different browsers. Let me know.",account_access,high
+1175,"Hi, hope you can help. the dashboard has been throwing a 500 error every time I try to load my reports. Thanks in advance.",technical_issue,low
+1391,Quick question - what regions do you have data centers in? Thanks.,general_inquiry,low
+1215,"Hi there, webhooks aren't firing anymore even though the endpoint is confirmed working. Thanks in advance.",technical_issue,high
+1193,"Hi, hope you can help. integration with our CRM stopped syncing two days ago with no error logs. Thanks.",technical_issue,high
+1397,"Hi, hope you can help. do you integrate with Slack for notifications? Appreciate the help.",general_inquiry,low
+1272,"Hi, could you add support for exporting reports directly to Google Sheets? This is a bit urgent for us.",feature_request,low
+1376,Support request: is there a mobile app available for iOS and Android? Appreciate the help.,general_inquiry,low
+1016,Support request: the password reset email never arrived. Can you resend it or reset it manually?,account_access,high
+1073,Support request: i forgot the email I signed up with and can't find a way to recover my account. Thanks in advance.,account_access,high
+1036,I changed my email address and now I can't log in with either the old or new one.,account_access,high
+1206,Quick question - the mobile app crashes immediately after opening the settings page.,technical_issue,high
+1290,"Hey, it would be great to have an audit log of who changed what and when. Appreciate the help.",feature_request,low
+1074,"Hi there, i forgot the email I signed up with and can't find a way to recover my account.",account_access,high
+1326,"Hi, what's the difference between the Pro and Business plans? Thanks in advance.",general_inquiry,high
+1004,"Hey, i can't log into my account, it keeps saying my password is wrong even after I reset it. Thanks.",account_access,high
+1343,"Hi, is there a limit on how many team members I can add? Thanks.",general_inquiry,high
+1392,"Hi, what regions do you have data centers in? Thanks in advance.",general_inquiry,high
+1159,Quick question - how do I update my billing address and VAT number on file? Thanks.,billing,medium
