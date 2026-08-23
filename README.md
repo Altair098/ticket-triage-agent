@@ -153,3 +153,4 @@ formulas are documented inline in `src/evaluate.py`.
   general inquiry likely warrant different risk tolerances.
 - Replace the assumed 4-minute baseline with a measured one from real ticket timestamps before
   citing the reduction number to anyone outside this project.
+# ticket-triage-agent
